@@ -1,0 +1,44 @@
+﻿
+Redis Cache
+
+Redis is an in-memory data store
+
+ 
+Performance
+
+Redis keeps data in memory (RAM), so reads/writes are microseconds fast.
+Way faster than going to SQL (which hits disk or needs complex query execution).
+
+
+Data Structures (Not just key-value)
+
+Supports Strings, Hashes, Lists, Sets, Sorted Sets, Bitmaps, Streams.
+
+Why Redis?
+
+Unlike an in-process cache (like MemoryCache in .NET), Redis is shared across servers → good for load balancing and scaling APIs.
+Ecosystem support is huge → almost every cloud provider has managed Redis.
+
+
+Use Cases (Beyond Caching) 
+ 
+Each key can have a time-to-live → automatic cleanup of old data.
+Rate limiting (count API calls per user in a timeframe). 
+Job queues (using Redis lists/streams).  
+
+Cons
+
+Redis can handle — max single value size is 512 MB.
+But large values reduce performance:
+Slower network transfer (every fetch).
+More memory pressure in Redis (Redis keeps everything in RAM).
+Cache invalidation becomes more expensive.
+if you try to store anything larger than 512 MB, Redis will reject it and throw an error.
+
+
+
+Caching Fundamentals
+Before delving into Redis caching, let's understand the basics of caching. Caching involves storing frequently accessed or computationally expensive data in a fast and easily accessible location,
+such as memory, to speed up subsequent requests. By storing data in a cache, applications can avoid the need to fetch data from slower data sources, such as databases or external APIs, thereby 
+improving response times and reducing server load.
+

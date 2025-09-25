@@ -1,0 +1,12 @@
+D:\Sakthi\Practice\RedisCachePOC.DAL\bin\Debug\net8.0\RedisCachePOC.DAL.deps.json
+D:\Sakthi\Practice\RedisCachePOC.DAL\bin\Debug\net8.0\RedisCachePOC.DAL.dll
+D:\Sakthi\Practice\RedisCachePOC.DAL\bin\Debug\net8.0\RedisCachePOC.DAL.pdb
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.AssemblyInfoInputs.cache
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.AssemblyInfo.cs
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.csproj.CoreCompileInputs.cache
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.dll
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\refint\RedisCachePOC.DAL.dll
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.pdb
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\ref\RedisCachePOC.DAL.dll
+D:\Sakthi\Practice\RedisCachePOC.DAL\obj\Debug\net8.0\RedisCachePOC.DAL.csproj.AssemblyReference.cache

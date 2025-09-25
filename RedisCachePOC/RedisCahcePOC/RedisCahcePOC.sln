@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedisCahcePOC.API", "RedisCahcePOC.API.csproj", "{BE8B0464-C216-4487-A8B5-8C19FE92C335}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedisCachePOC.BAL", "..\RedisCachePOC.BAL\RedisCachePOC.BAL.csproj", "{4D23041D-45C7-4D16-8439-04627DC34419}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedisCachePOC.DAL", "..\RedisCachePOC.DAL\RedisCachePOC.DAL.csproj", "{9595148B-2F4B-4D80-9255-34CC4D967166}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE8B0464-C216-4487-A8B5-8C19FE92C335}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE8B0464-C216-4487-A8B5-8C19FE92C335}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE8B0464-C216-4487-A8B5-8C19FE92C335}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE8B0464-C216-4487-A8B5-8C19FE92C335}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D23041D-45C7-4D16-8439-04627DC34419}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D23041D-45C7-4D16-8439-04627DC34419}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D23041D-45C7-4D16-8439-04627DC34419}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D23041D-45C7-4D16-8439-04627DC34419}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9595148B-2F4B-4D80-9255-34CC4D967166}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9595148B-2F4B-4D80-9255-34CC4D967166}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9595148B-2F4B-4D80-9255-34CC4D967166}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9595148B-2F4B-4D80-9255-34CC4D967166}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6603E134-672E-4122-BB8E-CCF9193BC621}
+	EndGlobalSection
+EndGlobal
